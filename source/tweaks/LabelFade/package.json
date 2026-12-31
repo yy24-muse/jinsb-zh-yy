@@ -4,7 +4,7 @@
   "version": "1.0",
   "author": "34306",
   "section": "Home Screen",
-  "description": "Fades the names under the home screen icons, down to hidden.",
+  "description": "淡化主屏幕图标下方的名称，可完全隐藏。",
   "prefs": [
     { "key": "opacity", "title": "Label opacity (%)", "kind": "slider", "default": 0, "min": 0, "max": 100, "step": 5 },
     { "kind": "note", "title": "0 hides the names." }
