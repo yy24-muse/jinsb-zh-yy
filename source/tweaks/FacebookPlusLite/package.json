@@ -5,7 +5,7 @@
   "author": "34306, after Facebook Plus by S. SHAJON (GPL-3.0)",
   "section": "Apps",
   "app": "com.facebook.Facebook",
-  "description": "An example of a tweak for an app: watch stories without being seen, no jump to the next story, no ads in the feed, Reels, stories and videos, no shop and Messenger cards, tabs you do not use hidden.",
+  "description": "App 插件示例：匿名看快拍、快拍不自动跳下一个、动态/Reels/快拍/视频去广告、去掉商店与 Messenger 卡片、隐藏不用的标签。",
   "prefs": [
     { "key": "anonymous", "title": "Watch stories anonymously", "kind": "switch", "default": true },
     { "key": "stay", "title": "Stay on a story when it ends", "kind": "switch", "default": true },
