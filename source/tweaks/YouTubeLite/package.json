@@ -5,7 +5,7 @@
   "author": "34306, after YouTube-X by PoomSmart and YouMod by Tonwalter888",
   "section": "Apps",
   "app": "com.google.ios.youtube",
-  "description": "No ads before and inside videos, none in the feed and in search, playback in the background.",
+  "description": "视频前后及中间去广告，动态和搜索里也去广告，支持后台播放。",
   "prefs": [
     { "key": "noads", "title": "No ads", "kind": "switch", "default": true },
     { "key": "background", "title": "Play in the background", "kind": "switch", "default": true }
