@@ -1,0 +1,29 @@
+name: build-ipa
+
+on:
+  workflow_dispatch:
+  push:
+    paths-ignore: ['docs/**', '*.md']
+
+jobs:
+  build:
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick the newest Xcode
+        run: |
+          set -e
+          ls -d /Applications/Xcode*.app || true
+          NEWEST=$(ls -d /Applications/Xcode*.app | sort -V | tail -1)
+          sudo xcode-select -s "$NEWEST"
+          xcodebuild -version
+
+      - name: Build unsigned IPA (arm64e + arm64e.x1)
+        run: bash tools/make_ipa.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jinsb-ipa
+          path: out/jinsb.ipa
+          if-no-files-found: error
