@@ -143,3 +143,20 @@
 "The injection failed. Open jinsb to see the log." = "注入失败。请打开 jinsb 查看日志。";
 "iOS does not let jinsb run in the background. Open jinsb instead." = "iOS 不允许 jinsb 在后台运行。请直接打开 jinsb。";
 "Starts the tweaks without opening jinsb." = "无需打开 jinsb 即可启动插件。";
+
+/* Built-in source tweaks (source/tweaks) */
+"Hide the background" = "隐藏背景";
+"Hide the shadow" = "隐藏阴影";
+"Watch stories anonymously" = "匿名看快拍";
+"Stay on a story when it ends" = "快拍播完不自动跳下一个";
+"No ads in posts, Reels, stories and videos" = "帖子、Reels、快拍和视频去广告";
+"No shop and Messenger cards on posts and reels" = "帖子和 Reels 不显示商店与 Messenger 卡片";
+"Tabs to hide (names, separated by commas)" = "要隐藏的标签（填名称，逗号分隔）";
+"For example: Reels, Groups. The names are those under the icons, in the language of the app." = "例如：Reels, Groups。填图标下方的名称，语言与 App 一致。";
+"Label opacity (%)" = "图标名称不透明度（%）";
+"0 hides the names." = "设为 0 即隐藏名称。";
+"No ads between the videos" = "视频之间去广告";
+"No promoted posts" = "去推广帖";
+"No ads" = "去广告";
+"Play in the background" = "后台播放";
+"Starts the tweaks without opening jinsb." = "不打开 jinsb 直接启动插件。";
