@@ -5,7 +5,7 @@
   "author": "34306",
   "section": "Apps",
   "app": "com.ss.iphone.ugc.Ame",
-  "description": "No ads in the For You feed.",
+  "description": "推荐流去广告。",
   "prefs": [
     { "key": "noads", "title": "No ads between the videos", "kind": "switch", "default": true }
   ]
