@@ -5,7 +5,7 @@
   "author": "34306, after NeoFreeBird (GPL-3.0)",
   "section": "Apps",
   "app": "com.atebits.Tweetie2",
-  "description": "No promoted posts in the timelines, search and replies.",
+  "description": "时间线、搜索和回复里去推广帖。",
   "prefs": [
     { "key": "noads", "title": "No promoted posts", "kind": "switch", "default": true }
   ]
